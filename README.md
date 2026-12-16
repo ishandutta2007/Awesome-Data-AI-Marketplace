@@ -65,81 +65,81 @@ The **Data Marketplace Platform** software market is valued at approximately **$
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub stars.*
+*Sorted descending by GitHub_Stars.*
 
-- **[Ollama](https://github.com/ollama/ollama)** [![GitHub stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
+- **[Ollama](https://github.com/ollama/ollama)** [![GitHub_Stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
   Lightweight open-source local LLM runtime paired with a curated open model registry for pulling, customizing, and serving open-weight models via simple tags.
 
-- **[Dify](https://github.com/langgenius/dify)** [![GitHub stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
+- **[Dify](https://github.com/langgenius/dify)** [![GitHub_Stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
   Open-source LLM application development platform featuring an internal template marketplace, visual agentic workflows, RAG pipelines, and instant web-app publishing.
 
-- **[Open-WebUI](https://github.com/open-webui/open-webui)** [![GitHub stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
+- **[Open-WebUI](https://github.com/open-webui/open-webui)** [![GitHub_Stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
   Extensible, self-hosted AI workspace and community hub (`Open WebUI Community`) for sharing custom models, Modelfiles, Python tools, and prompt pipelines across teams.
 
-- **[MinIO](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
+- **[MinIO](https://github.com/minio/minio)** [![GitHub_Stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance, S3-compatible object storage system backing self-hosted data lakes, AI model registries, and decentralized data marketplaces.
 
-- **[Backstage (Spotify)](https://github.com/backstage/backstage)** [![GitHub stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
+- **[Backstage (Spotify)](https://github.com/backstage/backstage)** [![GitHub_Stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
   Open framework for building internal developer and data-product portals with self-service templates, software catalogs, and governance plugins.
 
-- **[Harbor](https://github.com/goharbor/harbor)** [![GitHub stars](https://img.shields.io/github/stars/goharbor/harbor?style=social&color=white)](https://github.com/goharbor/harbor/stargazers)  
+- **[Harbor](https://github.com/goharbor/harbor)** [![GitHub_Stars](https://img.shields.io/github/stars/goharbor/harbor?style=social&color=white)](https://github.com/goharbor/harbor/stargazers)  
   CNCF-graduated open-source OCI artifact registry capable of storing, vulnerability-scanning, signing, and distributing containerized AI models, Helm charts, and data apps.
 
-- **[MLflow (Model Registry & AI Gateway)](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+- **[MLflow (Model Registry & AI Gateway)](https://github.com/mlflow/mlflow)** [![GitHub_Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Industry-standard open-source ML lifecycle platform providing a centralized model and prompt registry for cataloging, versioning, and deploying internal AI models.
 
-- **[Hugging Face `datasets`](https://github.com/huggingface/datasets)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/datasets?style=social&color=white)](https://github.com/huggingface/datasets/stargazers)  
+- **[Hugging Face `datasets`](https://github.com/huggingface/datasets)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/datasets?style=social&color=white)](https://github.com/huggingface/datasets/stargazers)  
   Fast, memory-mapped Python library for accessing, streaming, and sharing thousands of open-source Parquet, audio, vision, and NLP datasets.
 
-- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub_Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   Unified open-source metadata repository, data quality profiler, and data collaboration workspace supporting data products, glossary terms, and cross-cloud lineage.
 
-- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub_Stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
   Modern open-source metadata platform and internal data product marketplace featuring schema discovery, lineage graphs, ownership, and data access workflows.
 
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   General-purpose policy engine for enforcing fine-grained entitlement, licensing, and row/column masking rules on marketplace datasets.
 
-- **[Apache Iceberg](https://github.com/apache/iceberg)** [![GitHub stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
+- **[Apache Iceberg](https://github.com/apache/iceberg)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
   High-performance open table format for huge analytic datasets enabling cross-engine interoperability across cloud data exchanges.
 
-- **[lakeFS](https://github.com/treeverse/lakeFS)** [![GitHub stars](https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white)](https://github.com/treeverse/lakeFS/stargazers)  
+- **[lakeFS](https://github.com/treeverse/lakeFS)** [![GitHub_Stars](https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white)](https://github.com/treeverse/lakeFS/stargazers)  
   Git-like data version control and branching layer for object storage, enabling reproducible dataset snapshots and safe publishing in data marketplaces.
 
-- **[CKAN](https://github.com/ckan/ckan)** [![GitHub stars](https://img.shields.io/github/stars/ckan/ckan?style=social&color=white)](https://github.com/ckan/ckan/stargazers)  
+- **[CKAN](https://github.com/ckan/ckan)** [![GitHub_Stars](https://img.shields.io/github/stars/ckan/ckan?style=social&color=white)](https://github.com/ckan/ckan/stargazers)  
   The world's leading open-source data management and data portal platform powering national, enterprise, and research data marketplaces with rich metadata, APIs, and harvesting.
 
-- **[Amundsen (Linux Foundation)](https://github.com/amundsen-io/amundsen)** [![GitHub stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
+- **[Amundsen (Linux Foundation)](https://github.com/amundsen-io/amundsen)** [![GitHub_Stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
   Open-source data discovery and metadata engine built by Lyft to help analysts and data scientists find, understand, and trust internal tables and dashboards.
 
-- **[Hugging Face `huggingface_hub`](https://github.com/huggingface/huggingface_hub)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/huggingface_hub?style=social&color=white)](https://github.com/huggingface/huggingface_hub/stargazers)  
+- **[Hugging Face `huggingface_hub`](https://github.com/huggingface/huggingface_hub)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/huggingface_hub?style=social&color=white)](https://github.com/huggingface/huggingface_hub/stargazers)  
   Official Python client for programmatic access to open-source model weights, spaces, and repositories on the Hugging Face Hub.
 
-- **[Unity Catalog (Open Source)](https://github.com/unitycatalog/unitycatalog)** [![GitHub stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white)](https://github.com/unitycatalog/unitycatalog/stargazers)  
+- **[Unity Catalog (Open Source)](https://github.com/unitycatalog/unitycatalog)** [![GitHub_Stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white)](https://github.com/unitycatalog/unitycatalog/stargazers)  
   Open, multi-modal catalog for data and AI governing tabular datasets, unstructured volumes, AI tools/functions, and open Delta Sharing endpoints across engines.
 
-- **[Apache Polaris (Incubating)](https://github.com/apache/polaris)** [![GitHub stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers)  
+- **[Apache Polaris (Incubating)](https://github.com/apache/polaris)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers)  
   Vendor-neutral open-source Iceberg REST Catalog enabling multi-engine cross-cloud table discovery, credential vending, and governed dataset sharing.
 
-- **[Apache XTable (Incubating)](https://github.com/apache/incubator-xtable)** [![GitHub stars](https://img.shields.io/github/stars/apache/incubator-xtable?style=social&color=white)](https://github.com/apache/incubator-xtable/stargazers)  
+- **[Apache XTable (Incubating)](https://github.com/apache/incubator-xtable)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/incubator-xtable?style=social&color=white)](https://github.com/apache/incubator-xtable/stargazers)  
   Omni-directional table format converter enabling seamless interoperability between Apache Iceberg, Delta Lake, and Apache Hudi in data exchanges.
 
-- **[Harvard Dataverse](https://github.com/IQSS/dataverse)** [![GitHub stars](https://img.shields.io/github/stars/IQSS/dataverse?style=social&color=white)](https://github.com/IQSS/dataverse/stargazers)  
+- **[Harvard Dataverse](https://github.com/IQSS/dataverse)** [![GitHub_Stars](https://img.shields.io/github/stars/IQSS/dataverse?style=social&color=white)](https://github.com/IQSS/dataverse/stargazers)  
   Open-source research data repository and exchange web application enabling organizations and universities to publish, cite (DOI), version, and share structured datasets.
 
-- **[Delta Sharing (Linux Foundation)](https://github.com/delta-io/delta-sharing)** [![GitHub stars](https://img.shields.io/github/stars/delta-io/delta-sharing?style=social&color=white)](https://github.com/delta-io/delta-sharing/stargazers)  
+- **[Delta Sharing (Linux Foundation)](https://github.com/delta-io/delta-sharing)** [![GitHub_Stars](https://img.shields.io/github/stars/delta-io/delta-sharing?style=social&color=white)](https://github.com/delta-io/delta-sharing/stargazers)  
   Open protocol for secure real-time exchange of large datasets across cloud platforms and compute engines—forming the open interoperability layer of modern data marketplaces.
 
-- **[Magda](https://github.com/magda-io/magda)** [![GitHub stars](https://img.shields.io/github/stars/magda-io/magda?style=social&color=white)](https://github.com/magda-io/magda/stargazers)  
+- **[Magda](https://github.com/magda-io/magda)** [![GitHub_Stars](https://img.shields.io/github/stars/magda-io/magda?style=social&color=white)](https://github.com/magda-io/magda/stargazers)  
   Federated, open-source data catalog and marketplace platform designed to crawl, index, enrich, and search disparate organizational data assets in one portal.
 
-- **[Eclipse Dataspace Components (EDC)](https://github.com/eclipse-edc/Connector)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-edc/Connector?style=social&color=white)](https://github.com/eclipse-edc/Connector/stargazers)  
+- **[Eclipse Dataspace Components (EDC)](https://github.com/eclipse-edc/Connector)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse-edc/Connector?style=social&color=white)](https://github.com/eclipse-edc/Connector/stargazers)  
   Modular open-source framework implementing International Data Spaces (IDS) and Gaia-X standards for sovereign, policy-enforced cross-organizational data exchange.
 
-- **[uData (etalab / data.gouv.fr)](https://github.com/opendatateam/udata)** [![GitHub stars](https://img.shields.io/github/stars/opendatateam/udata?style=social&color=white)](https://github.com/opendatateam/udata/stargazers)  
+- **[uData (etalab / data.gouv.fr)](https://github.com/opendatateam/udata)** [![GitHub_Stars](https://img.shields.io/github/stars/opendatateam/udata?style=social&color=white)](https://github.com/opendatateam/udata/stargazers)  
   Open-source social and catalog-driven open data portal platform designed for publishing, harvesting, and community-curating public and organizational datasets.
 
-- **[Ocean Protocol (`ocean.py`)](https://github.com/oceanprotocol/ocean.py)** [![GitHub stars](https://img.shields.io/github/stars/oceanprotocol/ocean.py?style=social&color=white)](https://github.com/oceanprotocol/ocean.py/stargazers)  
+- **[Ocean Protocol (`ocean.py`)](https://github.com/oceanprotocol/ocean.py)** [![GitHub_Stars](https://img.shields.io/github/stars/oceanprotocol/ocean.py?style=social&color=white)](https://github.com/oceanprotocol/ocean.py/stargazers)  
   Open-source decentralized data exchange stack enabling tokenized dataset publishing, access control, and privacy-preserving Compute-to-Data AI execution.
 
 > 💡 **Frameworks for building custom systems**: Combine **CKAN / DataHub / OpenMetadata** (dataset & data-product marketplace UI), **Delta Sharing + Apache Polaris** (open cross-cloud data exchange), **Eclipse Dataspace Components** (sovereign policy enforcement), **MLflow / Harbor** (AI model & artifact registry), and **MinIO + lakeFS** (versioned object storage) for a sovereign Data & AI Marketplace.
